@@ -83,6 +83,35 @@
         }
       },
       "response": []
+    },
+    {
+      "name": "POST Create Post",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Pertemuan 10 - Backend Python & Flutter\",\r\n  \"body\": \"Latihan kirim berbagai tipe data JSON lewat POST request\",\r\n  \"userId\": 1,\r\n  \"mahasiswa\": {\r\n    \"nama\": \"Fadhil Hidayattulloh\",\r\n    \"nim\": \"1124160087\",\r\n    \"prodi\": \"Teknik Informatika\"\r\n  },\r\n  \"materi\": [\r\n    \"REST API\",\r\n    \"HTTP POST\",\r\n    \"JSON Parsing\"\r\n  ],\r\n  \"pertemuan\": 10,\r\n  \"is_completed\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ]
+        }
+      },
+      "response": []
     }
   ]
 }
