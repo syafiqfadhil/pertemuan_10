@@ -57,6 +57,32 @@
         }
       },
       "response": []
+    },
+    {
+      "name": "GET Filter User",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts?userId=3",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ],
+          "query": [
+            {
+              "key": "userId",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
     }
   ]
 }
