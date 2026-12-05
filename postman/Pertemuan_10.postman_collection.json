@@ -91,7 +91,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"title\": \"Pertemuan 10 - Backend Python & Flutter\",\r\n  \"body\": \"Latihan kirim berbagai tipe data JSON lewat POST request\",\r\n  \"userId\": 1,\r\n  \"mahasiswa\": {\r\n    \"nama\": \"Fadhil Hidayattulloh\",\r\n    \"nim\": \"1124160087\",\r\n    \"prodi\": \"Teknik Informatika\"\r\n  },\r\n  \"materi\": [\r\n    \"REST API\",\r\n    \"HTTP POST\",\r\n    \"JSON Parsing\"\r\n  ],\r\n  \"pertemuan\": 10,\r\n  \"is_completed\": true\r\n}",
+          "raw": "{\r\n  \"title\": \"Pertemuan 10 - Backend Python & Flutter\",\r\n  \"body\": \"Latihan kirim berbagai tipe data JSON lewat POST request\",\r\n  \"userId\": 1,\r\n  \"mahasiswa\": {\r\n    \"nama\": \"Fadhil Hidayattulloh\",\r\n    \"nim\": \"1124160087\",\r\n    \"prodi\": \"Teknik Informatika\"\r\n  },\r\n  \"materi\": [\r\n    \"REST API\",\r\n    \"HTTP POST\",\r\n    \"JSON Parsing\"\r\n  ]\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -108,6 +108,36 @@
           ],
           "path": [
             "posts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT Update Post",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 1,\r\n  \"title\": \"Pertemuan 10 - Update Data REST API\",\r\n  \"body\": \"Memperbarui isi post menggunakan metode HTTP PUT di Postman untuk latihan Flutter & backend.\",\r\n  \"userId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts/1",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts",
+            "1"
           ]
         }
       },
