@@ -49,28 +49,33 @@ PERTEMUAN_10/
 - Endpoint: `http://localhost:5000/`
 - Hasil: Halaman Web Admin berjalan di `localhost` dan dapat diakses untuk mengelola pengiriman notifikasi maupun memantau data yang terhubung ke API dan database.
 - Screenshot: `screenshots/01-web-admin-send.png`
+
   ![Web Admin Sender](screenshots/01-web-admin-send.png)
 
 2. Bukti Request & Response Pengiriman Notifikasi (Web Admin)
 - Endpoint: `POST/api/notifications`
 - Hasil: Setelah tombol kirim diklik, bagian Request memperlihatkan payload JSON yang dikirim (target_type: "user", user_id: 6), sedangkan bagian Response menampilkan success: true, pesan "Notifikasi disimpan & dikirim", recipient_count: 1, sent_count: 1, failed_count: 0, serta status: 200 dari FCM pada device_id: 1.
 - Screenshot: `screenshots/02-web-admin-response.png`
+
   ![Hasil Response](screenshots/02-web-admin-response.png)
 
 3. Pengujian Web Admin — Daftar Device
 - Endpoint: `http://localhost:5000/devices`
 - Hasil: Daftar device yang terdaftar dari aplikasi Flutter beserta pemilik, platform, dan potongan fcm_token tampil di halaman Devices.
 - Screenshot: `screenshots/03-web-admin-device.png`
+
   ![Daftar Device](screenshots/03-web-admin-device.png)
 
 4. Pengujian Web Admin — Daftar / Riwayat Notifikasi
 - Endpoint: `http://localhost:5000/history`
 - Hasil: Riwayat notifikasi yang pernah dikirim beserta jumlah penerima, status terkirim/gagal, dan jumlah sudah dibaca tampil di halaman History
 - Screenshot: `screenshots/04-web-admin-history.png`
+
   ![Riwayat Notifikasi](screenshots/04-web-admin-history.png)
 
 5. Pengujian Notifikasi Masuk di Android Emulator
 - Perangkat: Emulator Android.
 - Hasil: Notifikasi berhasil diterima/muncul di perangkat Android yang `fcm_token`-nya sudah terdaftar di database.
 - Screenshot: `screenshots/05-user-notifikasi.png`
+
   ![Notifikasi Masuk di Android](screenshots/05-user-notifikasi.png)
